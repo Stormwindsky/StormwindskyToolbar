@@ -1,0 +1,3 @@
+content  stormwindskytoolbar  content/
+skin     stormwindskytoolbar  classic/1.0  skin/
+overlay  chrome://browser/content/browser.xul  chrome://stormwindskytoolbar/content/overlay.xul

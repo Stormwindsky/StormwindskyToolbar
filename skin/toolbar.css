@@ -1,0 +1,28 @@
+.stormwindsky-btn .toolbarbutton-icon {
+    max-height: 24px;
+    width: auto;
+}
+
+.stormwindsky-znak-btn .toolbarbutton-icon {
+    list-style-image: url("chrome://stormwindskytoolbar/skin/Znak.png");
+    width: 24px;
+    height: 24px;
+}
+
+.stormwindsky-notepad-btn .toolbarbutton-icon {
+    list-style-image: url("chrome://stormwindskytoolbar/skin/Notepad.png");
+    width: 46px;
+    height: 24px;
+}
+
+.stormwindsky-draw-btn .toolbarbutton-icon {
+    list-style-image: url("chrome://stormwindskytoolbar/skin/Draw.png");
+    width: 46px;
+    height: 24px;
+}
+
+.stormwindsky-list-btn .toolbarbutton-icon {
+    list-style-image: url("chrome://stormwindskytoolbar/skin/List.png");
+    width: 64px;
+    height: 24px;
+}

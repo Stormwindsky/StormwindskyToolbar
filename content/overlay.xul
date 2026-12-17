@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="chrome://stormwindskytoolbar/skin/toolbar.css" type="text/css"?>
+<overlay id="stormwindsky-toolbar-overlay"
+         xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
+
+  <script type="application/javascript" src="chrome://stormwindskytoolbar/content/script.js"/>
+
+  <toolbox id="navigator-toolbox">
+    <toolbar id="stormwindsky-toolbar"
+             toolbarname="Stormwindsky Toolbar"
+             customizable="true"
+             mode="icons"
+             context="toolbar-context-menu"
+             class="chromeclass-toolbar">
+
+      <toolbarbutton id="znak-home-button"
+                     class="toolbarbutton-1 stormwindsky-btn stormwindsky-znak-btn"
+                     label="Znak"
+                     tooltiptext="Znak - Stormwindsky Mascot"
+                     oncommand="StormwindskyToolbar.openUrl('https://www.stormwindsky.com/');"/>
+
+      <toolbarseparator/>
+
+      <toolbarbutton id="stormwindsky-notepad-btn"
+                     class="toolbarbutton-1 stormwindsky-btn stormwindsky-notepad-btn"
+                     label="Notepad Online"
+                     tooltiptext="Open Notepad Online"
+                     oncommand="StormwindskyToolbar.openUrl('https://www.stormwindsky.com/PublicDomain/HTML/Useful/Notepad%20Online.html');"/>
+
+      <toolbarbutton id="stormwindsky-paint-btn"
+                     class="toolbarbutton-1 stormwindsky-btn stormwindsky-draw-btn"
+                     label="Paint Online"
+                     tooltiptext="Open Paint Online"
+                     oncommand="StormwindskyToolbar.openUrl('https://www.stormwindsky.com/PublicDomain/HTML/Useful/Paint%20Online.html');"/>
+
+      <toolbarbutton id="stormwindsky-lists-btn"
+                     class="toolbarbutton-1 stormwindsky-btn stormwindsky-list-btn"
+                     label="Lists of Lists I Have Created"
+                     tooltiptext="Open Lists of Lists I Have Created"
+                     oncommand="StormwindskyToolbar.openUrl('https://www.stormwindsky.com/PublicDomain/HTML/Useful/Lists%20of%20Lists%20I%20Have%20Created.html');"/>
+
+    </toolbar>
+  </toolbox>
+</overlay>
